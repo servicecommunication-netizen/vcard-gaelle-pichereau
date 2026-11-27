@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:PICHEREAU;Gaelle;;;
+FN:Gaelle PICHEREAU
+ORG:BTP CFA Centre-Val de Loire
+TITLE:Adjointe de Direction chargée de la Pédagogie
+TEL;TYPE=WORK,VOICE:0246990730
+TEL;TYPE=CELL,VOICE:0757080847
+EMAIL;TYPE=PREF,INTERNET:gaelle.pichereau@btpcfa-cvdl.fr
+URL:https://btpcfa-cvdl.fr
+ADR;TYPE=WORK:;;106 Rue Marcel Cachin;Saint-Pierre-des-Corps;;37700;France
+END:VCARD
